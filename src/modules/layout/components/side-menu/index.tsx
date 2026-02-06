@@ -12,11 +12,10 @@ import { HttpTypes } from "@medusajs/types"
 import { Locale } from "@lib/data/locales"
 
 const SideMenuItems = {
-  Home: "/",
-  Store: "/store",
-  Account: "/account",
-  Cart: "/cart",
+  Home: '/',
+  Plushies: '/us/categories/plushies',
 }
+
 
 type SideMenuProps = {
   regions: HttpTypes.StoreRegion[] | null
